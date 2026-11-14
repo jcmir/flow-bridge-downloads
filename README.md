@@ -1,39 +1,23 @@
-# FLOW BRIDGE — Google Flow в Chrome
+# FLOW BRIDGE
+
+| Продукт | Платформы | Версия |
+|---|---|---|
+| FLOW BRIDGE Windows Desktop | Windows | [FLOW BRIDGE Windows Desktop v0.1.8 Stable](https://github.com/jcmir/flow-bridge-downloads/releases/tag/v0.1.8) |
+| FLOW BRIDGE Chrome Extension | Google Chrome на Windows и macOS | v0.1.2 Beta |
+
+## FLOW BRIDGE Chrome Extension
 
 **FLOW BRIDGE** — независимое расширение для Google Chrome, которое помогает открывать и использовать веб-интерфейс Google Flow в регионах, где доступ к сервису ограничен.
 
 Расширение работает прямо в обычном браузере Google Chrome и не требует установки сторонних программ.
 
-* **Версия:** 0.1.1 Beta
-* **Поддерживаемые платформы: Windows и macOS.**
-* **Статус: Beta.**
+После публикации Beta архив FLOW_BRIDGE_Chrome_Extension_v0.1.2.zip появится на странице выпуска 0.1.2. [страница релиза v0.1.2 Beta](https://github.com/jcmir/flow-bridge-downloads/releases/tag/v0.1.2)
 
----
+SHA-256 архива v0.1.2
 
-### Загрузка
+`58a92233e849a9214ec1ba2ceee2160aa884b1e6fb39b86fef06fc1283a60b74`
 
-Релизный архив расширения публикуется в разделе релизов репозитория:
-
-👉 **[Перейти к загрузке в GitHub Releases](https://github.com/jcmir/flow-bridge-downloads/releases)**
-
-| Файл | Описание | Версия | Контрольная сумма (SHA-256) |
-|---|---|---|---|
-| `FLOW_BRIDGE_Chrome_Extension_v0.1.1.zip` | Архив расширения FLOW BRIDGE | `0.1.1 Beta` | `89da7545e0916d9df48bc82e3eb22a39b89313f4e003801485276fe148fdac04` |
-| [`SHA256SUMS`](SHA256SUMS) | Контрольная сумма дистрибутива | — | — |
-
----
-
-### Как начать
-
-1. Скачайте архив `FLOW_BRIDGE_Chrome_Extension_v0.1.1.zip` из раздела [Releases](https://github.com/jcmir/flow-bridge-downloads/releases).
-2. Распакуйте архив в постоянную папку на диске.
-3. Откройте в Chrome страницу `chrome://extensions` и включите **«Режим разработчика»** (Developer mode).
-4. Нажмите **«Загрузить распакованное расширение»** (Load unpacked) и укажите папку `flow-bridge-extension`.
-5. Откройте [Google Flow](https://flow.google.com/) и проверьте статус расширения.
-
-Подробные пошаговые указания приведены в [руководстве по установке](INSTALL.md).
-
----
+Для установки и перехода с предыдущей версии используйте [руководство по установке](INSTALL.md). Для отката доступна [Chrome Extension v0.1.1 Beta](https://github.com/jcmir/flow-bridge-downloads/releases/tag/v0.1.1-beta).
 
 ### Что важно знать
 
@@ -52,4 +36,3 @@
 * [Пошаговая установка](INSTALL.md)
 * [Политика конфиденциальности](PRIVACY.md)
 * [Политика безопасности](SECURITY.md)
-* [Контрольные суммы (SHA256SUMS)](SHA256SUMS)
