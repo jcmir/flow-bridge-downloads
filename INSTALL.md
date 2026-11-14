@@ -2,7 +2,7 @@
 
 Инструкция предназначена для Google Chrome на Windows и macOS. Файлы для приложения Windows доступны на странице [FLOW BRIDGE Windows Desktop v0.1.8 Stable](https://github.com/jcmir/flow-bridge-downloads/releases/tag/v0.1.8).
 
-После публикации архив расширения будет доступен на странице выпуска. [страница релиза v0.1.2 Beta](https://github.com/jcmir/flow-bridge-downloads/releases/tag/v0.1.2)
+Архив расширения доступен на странице выпуска. [страница релиза v0.1.2 Beta](https://github.com/jcmir/flow-bridge-downloads/releases/tag/v0.1.2)
 
 SHA-256 архива v0.1.2
 

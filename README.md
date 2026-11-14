@@ -11,7 +11,7 @@
 
 Расширение работает прямо в обычном браузере Google Chrome и не требует установки сторонних программ.
 
-После публикации Beta архив FLOW_BRIDGE_Chrome_Extension_v0.1.2.zip появится на странице выпуска 0.1.2. [страница релиза v0.1.2 Beta](https://github.com/jcmir/flow-bridge-downloads/releases/tag/v0.1.2)
+Скачайте архив `FLOW_BRIDGE_Chrome_Extension_v0.1.2.zip` со страницы выпуска. [страница релиза v0.1.2 Beta](https://github.com/jcmir/flow-bridge-downloads/releases/tag/v0.1.2)
 
 SHA-256 архива v0.1.2
 
